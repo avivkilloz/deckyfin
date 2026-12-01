@@ -1,6 +1,10 @@
 {
   "name": "deckyfin",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avivkilloz/deckyfin.git"
+  },
   "description": "Deckyfin - Game Manager for Steam",
   "license": "MIT",
   "author": "Aviv Illoz",
